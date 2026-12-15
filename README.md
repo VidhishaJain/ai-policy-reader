@@ -11,4 +11,4 @@ A Python project that reads AI policy documents from four countries, asks each o
 - Rules for the AI: answer only from the document, say "Not addressed" when a document is silent, and point to where each answer came from
 - Output: one comparison table
 
-Built with Python, Jupyter and the Gemini API. Part of a series: AI Law Explainer, then AI Policy Reader, then a test of how far the reader's answers can be trusted.
+Built with Python, Jupyter and the Gemini API.
